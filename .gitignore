@@ -1,0 +1,26 @@
+# Python and PyInstaller
+.venv*/
+__pycache__/
+*.py[cod]
+build/
+dist/
+.work/
+*.exe
+
+# User settings, pairing records and local diagnostics
+.env*
+camera.json
+language.txt
+*.log
+*.pcap*
+*.etl
+
+# Camera originals, firmware and imported Looks stay local
+*.lfu
+*.[Dd][Nn][Gg]
+*.[Jj][Pp][Gg]
+*.[Jj][Pp][Ee][Gg]
+*.part
+*.cube
+*.q3look
+*.bin
