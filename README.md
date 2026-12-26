@@ -44,3 +44,9 @@ The output is `dist\Q3Looks.exe`. The program uses the Windows Bluetooth and Wi-
 ## Local data / 本地数据
 
 The app keeps the camera registration and UI language in `%LOCALAPPDATA%\Q3Looks\`. The hotspot password is not written to the registration file. Photos are saved in the folder you select. Do not share your registration file, private photos or network logs in bug reports.
+
+## License / 许可证
+
+Q3 Looks uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) for its original code, documentation and LUTs in [Looks](Looks/). Section 2 excludes Anthropic, PBC and the other parties it defines. Everyone else may use, modify, redistribute and sell the work under the license terms. Third-party components retain their own licenses.
+
+Q3 Looks 的原创代码、文档及 [Looks](Looks/) 中的原创滤镜采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。第 2 条排除 Anthropic, PBC 及该条定义的其他相关方。其他用户可按协议使用、修改、再分发和商用。第三方组件沿用各自的许可证。
